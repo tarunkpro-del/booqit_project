@@ -1,0 +1,54 @@
+
+project_id = "ggclvurfcykbwmhfftkn"
+
+[api]
+port = 54321
+schemas = ["public", "storage"]
+extra_search_path = ["public", "extensions"]
+max_rows = 1000
+
+[db]
+port = 54322
+
+[studio]
+port = 54323
+
+[inbucket]
+port = 54324
+smtp_port = 54325
+pop3_port = 54326
+
+[storage]
+file_size_limit = "50MiB"
+
+[[storage.buckets]]
+name = "merchant_images"
+public = true
+
+[auth]
+site_url = "https://app.booqit.in"
+additional_redirect_urls = [
+  "http://localhost:3000",
+  "https://localhost:3000",
+  "https://11abe201-5c2e-4bfd-8399-358f356fd184.lovableproject.com",
+  "https://app.booqit.in/reset-password",
+  "http://localhost:3000/reset-password",
+  "https://localhost:3000/reset-password",
+  "https://11abe201-5c2e-4bfd-8399-358f356fd184.lovableproject.com/reset-password",
+  # Capacitor deep link support
+  "com.x16studios.booqit://reset-password",
+  "com.x16studios.booqit://auth"
+]
+jwt_expiry = 86400 # 24 hours
+enable_refresh_token_rotation = true
+refresh_token_reuse_interval = 10
+enable_signup = true
+enable_email_confirmations = true
+# Increased password reset token expiry to 2 hours for better UX
+password_reset_expiry = 7200
+# Ensure email delivery is reliable
+enable_anonymous_sign_ins = false
+disable_signup = false
+# More generous email rate limiting
+email_rate_limit = 20
+email_rate_limit_window = 3600 # 1 hour window

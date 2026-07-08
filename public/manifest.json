@@ -1,0 +1,84 @@
+
+{
+  "name": "BooqIt - Booking Made Simple",
+  "short_name": "BooqIt",
+  "description": "Book appointments with your favorite services in India",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#ffffff",
+  "theme_color": "#7E57C2",
+  "scope": "/",
+  "lang": "en",
+  "categories": ["business", "lifestyle"],
+  "screenshots": [
+    {
+      "src": "/icons/screenshot-wide.png",
+      "sizes": "1280x720",
+      "type": "image/png",
+      "form_factor": "wide"
+    },
+    {
+      "src": "/icons/screenshot-narrow.png", 
+      "sizes": "720x1280",
+      "type": "image/png",
+      "form_factor": "narrow"
+    }
+  ],
+  "icons": [
+    {
+      "src": "/lovable-uploads/bdfdeed4-081b-4ac9-aaec-2bcb61ed6ee9.png",
+      "sizes": "72x72",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/lovable-uploads/bdfdeed4-081b-4ac9-aaec-2bcb61ed6ee9.png",
+      "sizes": "96x96",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/lovable-uploads/bdfdeed4-081b-4ac9-aaec-2bcb61ed6ee9.png",
+      "sizes": "128x128",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/lovable-uploads/bdfdeed4-081b-4ac9-aaec-2bcb61ed6ee9.png",
+      "sizes": "152x152",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/lovable-uploads/bdfdeed4-081b-4ac9-aaec-2bcb61ed6ee9.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/lovable-uploads/bdfdeed4-081b-4ac9-aaec-2bcb61ed6ee9.png",
+      "sizes": "384x384",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/lovable-uploads/bdfdeed4-081b-4ac9-aaec-2bcb61ed6ee9.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/lovable-uploads/bdfdeed4-081b-4ac9-aaec-2bcb61ed6ee9.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/lovable-uploads/bdfdeed4-081b-4ac9-aaec-2bcb61ed6ee9.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

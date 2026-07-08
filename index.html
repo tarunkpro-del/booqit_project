@@ -1,0 +1,81 @@
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>BooqIt | Booking Made Simple</title>
+    <meta name="description" content="BooqIt - The ultimate booking platform for services in India" />
+    <meta name="author" content="BooqIt" />
+
+    <!-- PWA Meta Tags -->
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <meta name="apple-mobile-web-app-title" content="BooqIt">
+    
+    <!-- Manifest -->
+    <link rel="manifest" href="/manifest.json">
+
+    <!-- Updated Icons - Using new BooqIt logo -->
+    <link rel="icon" type="image/png" sizes="32x32" href="/lovable-uploads/bdfdeed4-081b-4ac9-aaec-2bcb61ed6ee9.png">
+    <link rel="apple-touch-icon" href="/lovable-uploads/bdfdeed4-081b-4ac9-aaec-2bcb61ed6ee9.png">
+
+    <!-- Preload critical images for faster loading -->
+    <link rel="preload" as="image" href="/lovable-uploads/af83ca05-7d12-4bb4-9e5e-9d7e0421b721.png">
+    <link rel="preload" as="image" href="/lovable-uploads/e8017a81-26c0-495a-af95-e68ca23ba46c.png">
+    <link rel="preload" as="image" href="/lovable-uploads/d7dc2456-35dc-4a91-bbac-3783a243d686.png">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="BooqIt | Booking Made Simple" />
+    <meta property="og:description" content="Book appointments with your favorite services in just a few taps" />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="/lovable-uploads/bdfdeed4-081b-4ac9-aaec-2bcb61ed6ee9.png" />
+
+    <!-- Theme Colors -->
+    <meta name="theme-color" content="#7E57C2">
+    <meta name="msapplication-TileColor" content="#7E57C2">
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="@booqit" />
+    <meta name="twitter:image" content="/lovable-uploads/bdfdeed4-081b-4ac9-aaec-2bcb61ed6ee9.png" />
+
+    <!-- Capacitor: iOS Safe Area Support -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Righteous&display=swap" rel="stylesheet">
+
+    <!-- Capacitor: Prevent zooming on inputs -->
+    <style>
+      input[type="color"],
+      input[type="date"],
+      input[type="datetime"],
+      input[type="datetime-local"],
+      input[type="email"],
+      input[type="month"],
+      input[type="number"],
+      input[type="password"],
+      input[type="search"],
+      input[type="tel"],
+      input[type="text"],
+      input[type="time"],
+      input[type="url"],
+      input[type="week"],
+      select:focus,
+      textarea {
+        font-size: 16px !important;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div id="root"></div>
+    <!-- IMPORTANT: DO NOT REMOVE THIS SCRIPT TAG OR THIS VERY COMMENT! -->
+    <script src="https://cdn.gpteng.co/gptengineer.js" type="module"></script>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

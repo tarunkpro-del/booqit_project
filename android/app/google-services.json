@@ -1,0 +1,30 @@
+
+{
+  "project_info": {
+    "project_number": "486416254991",
+    "project_id": "booqit09-f4cfc",
+    "storage_bucket": "booqit09-f4cfc.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:486416254991:android:e30bffb187fd8e0ad2fb7a",
+        "android_client_info": {
+          "package_name": "com.x16studios.booqit"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBZXQp0IuO9nQBFUyhLRGsnRuLTJ-UQu44"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
